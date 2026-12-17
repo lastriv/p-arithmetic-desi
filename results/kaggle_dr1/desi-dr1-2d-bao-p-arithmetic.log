@@ -1,0 +1,39 @@
+[{"stream_name":"stdout","time":12.148135637,"data":"PyTorch 2.11.0+cu130, CUDA available: True\n"}
+,{"stream_name":"stdout","time":12.184471006,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":12.184692753,"data":"Downloading https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_NGC_clustering.dat.fits ...\n"}
+,{"stream_name":"stdout","time":15.299490685,"data":"  Saved LRG_NGC_clustering.dat.fits (143.2 MB) in 3.1s\n"}
+,{"stream_name":"stdout","time":15.301539009,"data":"Downloading https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_NGC_0_clustering.ran.fits ...\n"}
+,{"stream_name":"stdout","time":128.971836259,"data":"  Saved LRG_NGC_0_clustering.ran.fits (985.9 MB) in 113.7s\n"}
+,{"stream_name":"stdout","time":129.619755306,"data":"[NGC 0.4\u003cz\u003c0.6] N_data=346761, N_rand=250000\n"}
+,{"stream_name":"stdout","time":195.279736369,"data":"  NGC GPU pair counts done in 65.7s\n"}
+,{"stream_name":"stdout","time":195.285852718,"data":"Downloading https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_SGC_clustering.dat.fits ...\n"}
+,{"stream_name":"stdout","time":198.190987144,"data":"  Saved LRG_SGC_clustering.dat.fits (64.3 MB) in 2.9s\n"}
+,{"stream_name":"stdout","time":198.192444356,"data":"Downloading https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/LRG_SGC_0_clustering.ran.fits ...\n"}
+,{"stream_name":"stdout","time":276.367948643,"data":"  Saved LRG_SGC_0_clustering.ran.fits (520.8 MB) in 78.2s\n"}
+,{"stream_name":"stdout","time":276.712569039,"data":"[SGC 0.4\u003cz\u003c0.6] N_data=160150, N_rand=250000\n"}
+,{"stream_name":"stdout","time":309.459673735,"data":"  SGC GPU pair counts done in 32.7s\n"}
+,{"stream_name":"stdout","time":309.509080132,"data":"\n"}
+,{"stream_name":"stdout","time":309.509115513,"data":"=== DESI DR1 LRG (0.4 \u003c= z \u003c= 0.6, z_eff=0.5098) ===\n"}
+,{"stream_name":"stdout","time":309.509120627,"data":"  Fitted:      theta_BAO = 5.207 deg, Delta z_BAO = 0.04736\n"}
+,{"stream_name":"stdout","time":309.509124067,"data":"  Vacuum-P:    theta_BAO = 4.388 deg, Delta z_BAO = 0.04461\n"}
+,{"stream_name":"stdout","time":309.509127217,"data":"  Planck-LCDM: theta_BAO = 4.245 deg, Delta z_BAO = 0.04397\n"}
+,{"stream_name":"stdout","time":309.821432212,"data":"Cached: LRG_NGC_clustering.dat.fits (143.2 MB)\n"}
+,{"stream_name":"stdout","time":309.821456825,"data":"Cached: LRG_NGC_0_clustering.ran.fits (985.9 MB)\n"}
+,{"stream_name":"stdout","time":310.542363089,"data":"[NGC 0.6\u003cz\u003c0.8] N_data=533955, N_rand=250000\n"}
+,{"stream_name":"stdout","time":418.495940781,"data":"  NGC GPU pair counts done in 108.0s\n"}
+,{"stream_name":"stdout","time":418.499438556,"data":"Cached: LRG_SGC_clustering.dat.fits (64.3 MB)\n"}
+,{"stream_name":"stdout","time":418.499474048,"data":"Cached: LRG_SGC_0_clustering.ran.fits (520.8 MB)\n"}
+,{"stream_name":"stdout","time":418.899136568,"data":"[SGC 0.6\u003cz\u003c0.8] N_data=237939, N_rand=250000\n"}
+,{"stream_name":"stdout","time":464.180342757,"data":"  SGC GPU pair counts done in 45.3s\n"}
+,{"stream_name":"stdout","time":464.209083394,"data":"\n"}
+,{"stream_name":"stdout","time":464.209118891,"data":"=== DESI DR1 LRG (0.6 \u003c= z \u003c= 0.8, z_eff=0.7063) ===\n"}
+,{"stream_name":"stdout","time":464.209123706,"data":"  Fitted:      theta_BAO = 5.134 deg, Delta z_BAO = 0.05013\n"}
+,{"stream_name":"stdout","time":464.209127542,"data":"  Vacuum-P:    theta_BAO = 3.326 deg, Delta z_BAO = 0.04984\n"}
+,{"stream_name":"stdout","time":464.2091317,"data":"  Planck-LCDM: theta_BAO = 3.236 deg, Delta z_BAO = 0.04959\n"}
+,{"stream_name":"stderr","time":469.689872987,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":469.689928801,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":469.964484548,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":469.964516487,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":470.815178068,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":471.937319033,"data":"[NbConvertApp] Writing 342866 bytes to __results__.html\n"}
+]

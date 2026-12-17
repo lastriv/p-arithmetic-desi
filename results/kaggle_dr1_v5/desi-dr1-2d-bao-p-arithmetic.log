@@ -1,0 +1,215 @@
+[{"stream_name":"stdout","time":19.901338084,"data":"PyTorch 2.11.0+cu130, CUDA GPUs: 2\n"}
+,{"stream_name":"stdout","time":19.917474812000002,"data":"  GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":19.917494601,"data":"  GPU 1: Tesla T4\n"}
+,{"stream_name":"stdout","time":19.917498933,"data":"Prefetching all 4 DESI DR1 FITS catalogs (sequential with retries to avoid LBL 503)...\n"}
+,{"stream_name":"stdout","time":22.473160209,"data":"    LRG_NGC_clustering.dat.fits: 35% (50.3/143.2 MB)\n"}
+,{"stream_name":"stdout","time":23.726925897,"data":"    LRG_NGC_clustering.dat.fits: 58% (83.9/143.2 MB)\n"}
+,{"stream_name":"stdout","time":25.143168845,"data":"    LRG_NGC_clustering.dat.fits: 82% (117.4/143.2 MB)\n"}
+,{"stream_name":"stdout","time":26.771538589,"data":"    LRG_NGC_clustering.dat.fits: 100% (143.2/143.2 MB)\n"}
+,{"stream_name":"stdout","time":26.771575154,"data":"  Downloaded LRG_NGC_clustering.dat.fits (143.2 MB) in 6.9s\n"}
+,{"stream_name":"stdout","time":37.803711215999996,"data":"    LRG_NGC_0_clustering.ran.fits: 25% (251.7/985.9 MB)\n"}
+,{"stream_name":"stdout","time":68.157208743,"data":"    LRG_NGC_0_clustering.ran.fits: 51% (503.3/985.9 MB)\n"}
+,{"stream_name":"stdout","time":98.523615162,"data":"    LRG_NGC_0_clustering.ran.fits: 76% (755.0/985.9 MB)\n"}
+,{"stream_name":"stdout","time":117.648481374,"data":"    LRG_NGC_0_clustering.ran.fits: 100% (985.9/985.9 MB)\n"}
+,{"stream_name":"stdout","time":117.64855311,"data":"  Downloaded LRG_NGC_0_clustering.ran.fits (985.9 MB) in 90.9s\n"}
+,{"stream_name":"stdout","time":118.755474832,"data":"    LRG_SGC_clustering.dat.fits: 26% (16.8/64.3 MB)\n"}
+,{"stream_name":"stdout","time":119.247359397,"data":"    LRG_SGC_clustering.dat.fits: 52% (33.6/64.3 MB)\n"}
+,{"stream_name":"stdout","time":119.864725744,"data":"    LRG_SGC_clustering.dat.fits: 78% (50.3/64.3 MB)\n"}
+,{"stream_name":"stdout","time":120.384794911,"data":"    LRG_SGC_clustering.dat.fits: 100% (64.3/64.3 MB)\n"}
+,{"stream_name":"stdout","time":120.384832546,"data":"  Downloaded LRG_SGC_clustering.dat.fits (64.3 MB) in 2.7s\n"}
+,{"stream_name":"stdout","time":124.267616023,"data":"    LRG_SGC_0_clustering.ran.fits: 25% (134.2/520.8 MB)\n"}
+,{"stream_name":"stdout","time":128.220104549,"data":"    LRG_SGC_0_clustering.ran.fits: 51% (268.4/520.8 MB)\n"}
+,{"stream_name":"stdout","time":139.324171893,"data":"    LRG_SGC_0_clustering.ran.fits: 77% (402.7/520.8 MB)\n"}
+,{"stream_name":"stdout","time":156.140831942,"data":"    LRG_SGC_0_clustering.ran.fits: 100% (520.8/520.8 MB)\n"}
+,{"stream_name":"stdout","time":156.140868758,"data":"  Downloaded LRG_SGC_0_clustering.ran.fits (520.8 MB) in 35.8s\n"}
+,{"stream_name":"stdout","time":156.144592693,"data":"All FITS ready in 136.2s\n"}
+,{"stream_name":"stdout","time":156.144606728,"data":"\n"}
+,{"stream_name":"stdout","time":156.865083645,"data":"\n"}
+,{"stream_name":"stdout","time":156.865164843,"data":"[NGC 0.4\u003cz\u003c0.6] N_data=346761, N_rand=2000000, JK=16\n"}
+,{"stream_name":"stdout","time":158.394978081,"data":"    Pruned tiles: 5627/52326 (10.75%)\n"}
+,{"stream_name":"stdout","time":160.740569355,"data":"    [GPU 1]  20.0% (562/2813 tiles)\n"}
+,{"stream_name":"stdout","time":161.757637361,"data":"    [GPU 1]  40.0% (1124/2813 tiles)\n"}
+,{"stream_name":"stdout","time":162.229057912,"data":"    [GPU 0]  20.0% (562/2814 tiles)\n"}
+,{"stream_name":"stdout","time":162.872413966,"data":"    [GPU 1]  59.9% (1686/2813 tiles)\n"}
+,{"stream_name":"stdout","time":163.475255448,"data":"    [GPU 0]  39.9% (1124/2814 tiles)\n"}
+,{"stream_name":"stdout","time":164.312418686,"data":"    [GPU 0]  59.9% (1686/2814 tiles)\n"}
+,{"stream_name":"stdout","time":165.116794377,"data":"    [GPU 0]  79.9% (2248/2814 tiles)\n"}
+,{"stream_name":"stdout","time":165.178766531,"data":"    [GPU 1]  79.9% (2248/2813 tiles)\n"}
+,{"stream_name":"stdout","time":165.894306903,"data":"    [GPU 0]  99.9% (2810/2814 tiles)\n"}
+,{"stream_name":"stdout","time":165.905441667,"data":"    [GPU 0] 100.0% (2814/2814 tiles)\n"}
+,{"stream_name":"stdout","time":166.985281499,"data":"    [GPU 1]  99.9% (2810/2813 tiles)\n"}
+,{"stream_name":"stdout","time":166.987428037,"data":"    [GPU 1] 100.0% (2813/2813 tiles)\n"}
+,{"stream_name":"stdout","time":166.993599227,"data":"    Pruned tiles: 21815/211242 (10.33%)\n"}
+,{"stream_name":"stdout","time":177.090329039,"data":"    [GPU 1]  20.0% (2181/10907 tiles)\n"}
+,{"stream_name":"stdout","time":186.166418121,"data":"    [GPU 0]  20.0% (2181/10908 tiles)\n"}
+,{"stream_name":"stdout","time":186.321089164,"data":"    [GPU 1]  40.0% (4362/10907 tiles)\n"}
+,{"stream_name":"stdout","time":200.546632624,"data":"    [GPU 0]  40.0% (4362/10908 tiles)\n"}
+,{"stream_name":"stdout","time":202.238354864,"data":"    [GPU 1]  60.0% (6543/10907 tiles)\n"}
+,{"stream_name":"stdout","time":209.737047253,"data":"    [GPU 0]  60.0% (6543/10908 tiles)\n"}
+,{"stream_name":"stdout","time":219.499344944,"data":"    [GPU 0]  80.0% (8724/10908 tiles)\n"}
+,{"stream_name":"stdout","time":221.72449167,"data":"    [GPU 1]  80.0% (8724/10907 tiles)\n"}
+,{"stream_name":"stdout","time":228.851372236,"data":"    [GPU 0] 100.0% (10905/10908 tiles)\n"}
+,{"stream_name":"stdout","time":228.881237661,"data":"    [GPU 0] 100.0% (10908/10908 tiles)\n"}
+,{"stream_name":"stdout","time":239.400660874,"data":"    [GPU 1] 100.0% (10905/10907 tiles)\n"}
+,{"stream_name":"stdout","time":239.406539705,"data":"    [GPU 1] 100.0% (10907/10907 tiles)\n"}
+,{"stream_name":"stdout","time":239.418968626,"data":"    Pruned tiles: 22199/214185 (10.36%)\n"}
+,{"stream_name":"stdout","time":270.772322619,"data":"    [GPU 1]  20.0% (2219/11099 tiles)\n"}
+,{"stream_name":"stdout","time":279.119282411,"data":"    [GPU 0]  20.0% (2220/11100 tiles)\n"}
+,{"stream_name":"stdout","time":306.505506483,"data":"    [GPU 1]  40.0% (4438/11099 tiles)\n"}
+,{"stream_name":"stdout","time":320.833481377,"data":"    [GPU 0]  40.0% (4440/11100 tiles)\n"}
+,{"stream_name":"stdout","time":347.983905938,"data":"    [GPU 1]  60.0% (6657/11099 tiles)\n"}
+,{"stream_name":"stdout","time":352.923712983,"data":"    [GPU 0]  60.0% (6660/11100 tiles)\n"}
+,{"stream_name":"stdout","time":381.555077359,"data":"    [GPU 0]  80.0% (8880/11100 tiles)\n"}
+,{"stream_name":"stdout","time":389.972811771,"data":"    [GPU 1]  80.0% (8876/11099 tiles)\n"}
+,{"stream_name":"stdout","time":417.496594403,"data":"    [GPU 0] 100.0% (11100/11100 tiles)\n"}
+,{"stream_name":"stdout","time":431.915532274,"data":"    [GPU 1] 100.0% (11095/11099 tiles)\n"}
+,{"stream_name":"stdout","time":431.964171084,"data":"    [GPU 1] 100.0% (11099/11099 tiles)\n"}
+,{"stream_name":"stdout","time":431.983955627,"data":"  NGC GPU pair counts (with JK) done in 273.6s\n"}
+,{"stream_name":"stdout","time":432.4421951,"data":"\n"}
+,{"stream_name":"stdout","time":432.442229073,"data":"[SGC 0.4\u003cz\u003c0.6] N_data=160150, N_rand=1177451, JK=8\n"}
+,{"stream_name":"stdout","time":433.071836585,"data":"    Pruned tiles: 2247/16110 (13.95%)\n"}
+,{"stream_name":"stdout","time":433.379439845,"data":"    [GPU 1]  19.9% (224/1123 tiles)\n"}
+,{"stream_name":"stdout","time":433.492401847,"data":"    [GPU 0]  19.9% (224/1124 tiles)\n"}
+,{"stream_name":"stdout","time":433.754499415,"data":"    [GPU 1]  39.9% (448/1123 tiles)\n"}
+,{"stream_name":"stdout","time":433.96693975,"data":"    [GPU 0]  39.9% (448/1124 tiles)\n"}
+,{"stream_name":"stdout","time":434.125474129,"data":"    [GPU 1]  59.8% (672/1123 tiles)\n"}
+,{"stream_name":"stdout","time":434.394754242,"data":"    [GPU 0]  59.8% (672/1124 tiles)\n"}
+,{"stream_name":"stdout","time":434.441593951,"data":"    [GPU 1]  79.8% (896/1123 tiles)\n"}
+,{"stream_name":"stdout","time":434.752178163,"data":"    [GPU 0]  79.7% (896/1124 tiles)\n"}
+,{"stream_name":"stdout","time":435.130968391,"data":"    [GPU 0]  99.6% (1120/1124 tiles)\n"}
+,{"stream_name":"stdout","time":435.138736778,"data":"    [GPU 0] 100.0% (1124/1124 tiles)\n"}
+,{"stream_name":"stdout","time":435.16024078,"data":"    [GPU 1]  99.7% (1120/1123 tiles)\n"}
+,{"stream_name":"stdout","time":435.178589964,"data":"    [GPU 1] 100.0% (1123/1123 tiles)\n"}
+,{"stream_name":"stdout","time":435.181300606,"data":"    Pruned tiles: 9459/67662 (13.98%)\n"}
+,{"stream_name":"stdout","time":439.411664598,"data":"    [GPU 0]  20.0% (946/4730 tiles)\n"}
+,{"stream_name":"stdout","time":439.421479147,"data":"    [GPU 1]  20.0% (945/4729 tiles)\n"}
+,{"stream_name":"stdout","time":443.746681063,"data":"    [GPU 1]  40.0% (1890/4729 tiles)\n"}
+,{"stream_name":"stdout","time":445.804665153,"data":"    [GPU 0]  40.0% (1892/4730 tiles)\n"}
+,{"stream_name":"stdout","time":448.052759293,"data":"    [GPU 1]  59.9% (2835/4729 tiles)\n"}
+,{"stream_name":"stdout","time":450.583099278,"data":"    [GPU 0]  60.0% (2838/4730 tiles)\n"}
+,{"stream_name":"stdout","time":452.278911918,"data":"    [GPU 1]  79.9% (3780/4729 tiles)\n"}
+,{"stream_name":"stdout","time":455.477154772,"data":"    [GPU 0]  80.0% (3784/4730 tiles)\n"}
+,{"stream_name":"stdout","time":460.253940014,"data":"    [GPU 0] 100.0% (4730/4730 tiles)\n"}
+,{"stream_name":"stdout","time":460.736866007,"data":"    [GPU 1]  99.9% (4725/4729 tiles)\n"}
+,{"stream_name":"stdout","time":460.739639707,"data":"    [GPU 1] 100.0% (4729/4729 tiles)\n"}
+,{"stream_name":"stdout","time":460.744245338,"data":"    Pruned tiles: 10437/71631 (14.57%)\n"}
+,{"stream_name":"stdout","time":476.967954039,"data":"    [GPU 1]  20.0% (1043/5218 tiles)\n"}
+,{"stream_name":"stdout","time":477.535858785,"data":"    [GPU 0]  20.0% (1043/5219 tiles)\n"}
+,{"stream_name":"stdout","time":494.031018371,"data":"    [GPU 1]  40.0% (2086/5218 tiles)\n"}
+,{"stream_name":"stdout","time":497.402789344,"data":"    [GPU 0]  40.0% (2086/5219 tiles)\n"}
+,{"stream_name":"stdout","time":509.889710909,"data":"    [GPU 1]  60.0% (3129/5218 tiles)\n"}
+,{"stream_name":"stdout","time":516.83046906,"data":"    [GPU 0]  60.0% (3129/5219 tiles)\n"}
+,{"stream_name":"stdout","time":528.026461953,"data":"    [GPU 1]  80.0% (4172/5218 tiles)\n"}
+,{"stream_name":"stdout","time":533.91688382,"data":"    [GPU 0]  79.9% (4172/5219 tiles)\n"}
+,{"stream_name":"stdout","time":547.81801048,"data":"    [GPU 1]  99.9% (5215/5218 tiles)\n"}
+,{"stream_name":"stdout","time":547.826759915,"data":"    [GPU 1] 100.0% (5218/5218 tiles)\n"}
+,{"stream_name":"stdout","time":550.594810496,"data":"    [GPU 0]  99.9% (5215/5219 tiles)\n"}
+,{"stream_name":"stdout","time":550.669620028,"data":"    [GPU 0] 100.0% (5219/5219 tiles)\n"}
+,{"stream_name":"stdout","time":550.699041675,"data":"  SGC GPU pair counts (with JK) done in 117.6s\n"}
+,{"stream_name":"stdout","time":550.719004912,"data":"\n"}
+,{"stream_name":"stdout","time":550.719039155,"data":"================ ROBUSTNESS CHECK: 0.4 \u003c= z \u003c= 0.6 (z_eff=0.5098) ================\n"}
+,{"stream_name":"stdout","time":550.719046059,"data":"  Models: Vacuum-P=(4.3881 deg, 0.04461) | Planck-LCDM=(4.2451 deg, 0.04397)\n"}
+,{"stream_name":"stdout","time":550.798972904,"data":"  [NGC only]  theta_BAO = 4.4810 +/- 0.0668 deg, dz_BAO = 0.04921 +/- 0.00121 (amp=0.00504)\n"}
+,{"stream_name":"stdout","time":550.821612578,"data":"  [SGC only]  theta_BAO = 4.7489 +/- 0.1629 deg, dz_BAO = 0.04559 +/- 0.00254 (amp=0.00318)\n"}
+,{"stream_name":"stdout","time":551.38775585,"data":"  [COMBINED]  theta_BAO = 4.5668 +/- 0.2213 (JK, N=24) [diag: 0.0591] deg\n"}
+,{"stream_name":"stdout","time":551.387785563,"data":"              dz_BAO    = 0.04848 +/- 0.00247 (JK, N=24) [diag: 0.00103]\n"}
+,{"stream_name":"stdout","time":551.387790398,"data":"  Real JK pull vs Vacuum-P:    d_theta = +0.81 sigma, d_dz = +1.57 sigma\n"}
+,{"stream_name":"stdout","time":551.387794241,"data":"  Real JK pull vs Planck-LCDM: d_theta = +1.45 sigma, d_dz = +1.83 sigma\n"}
+,{"stream_name":"stdout","time":551.389160432,"data":"  Saved /kaggle/working/desi_dr1_lrg_2m_jk_0.4_0.6.npz\n"}
+,{"stream_name":"stdout","time":552.171720527,"data":"\n"}
+,{"stream_name":"stdout","time":552.171753971,"data":"[NGC 0.6\u003cz\u003c0.8] N_data=533955, N_rand=2000000, JK=16\n"}
+,{"stream_name":"stdout","time":553.748206699,"data":"    Pruned tiles: 6084/56616 (10.75%)\n"}
+,{"stream_name":"stdout","time":556.202771838,"data":"    [GPU 1]  20.0% (608/3042 tiles)\n"}
+,{"stream_name":"stdout","time":558.307578495,"data":"    [GPU 1]  40.0% (1216/3042 tiles)\n"}
+,{"stream_name":"stdout","time":559.938495502,"data":"    [GPU 0]  20.0% (608/3042 tiles)\n"}
+,{"stream_name":"stdout","time":561.337985263,"data":"    [GPU 1]  60.0% (1824/3042 tiles)\n"}
+,{"stream_name":"stdout","time":562.721751926,"data":"    [GPU 0]  40.0% (1216/3042 tiles)\n"}
+,{"stream_name":"stdout","time":564.720696348,"data":"    [GPU 0]  60.0% (1824/3042 tiles)\n"}
+,{"stream_name":"stdout","time":566.139873529,"data":"    [GPU 1]  79.9% (2432/3042 tiles)\n"}
+,{"stream_name":"stdout","time":566.670236997,"data":"    [GPU 0]  79.9% (2432/3042 tiles)\n"}
+,{"stream_name":"stdout","time":568.668004905,"data":"    [GPU 0]  99.9% (3040/3042 tiles)\n"}
+,{"stream_name":"stdout","time":568.669865653,"data":"    [GPU 0] 100.0% (3042/3042 tiles)\n"}
+,{"stream_name":"stdout","time":570.12910475,"data":"    [GPU 1]  99.9% (3040/3042 tiles)\n"}
+,{"stream_name":"stdout","time":570.130661269,"data":"    [GPU 1] 100.0% (3042/3042 tiles)\n"}
+,{"stream_name":"stdout","time":570.138162987,"data":"    Pruned tiles: 21371/209664 (10.19%)\n"}
+,{"stream_name":"stdout","time":586.746433413,"data":"    [GPU 1]  20.0% (2137/10685 tiles)\n"}
+,{"stream_name":"stdout","time":601.048201978,"data":"    [GPU 0]  20.0% (2137/10686 tiles)\n"}
+,{"stream_name":"stdout","time":602.459750827,"data":"    [GPU 1]  40.0% (4274/10685 tiles)\n"}
+,{"stream_name":"stdout","time":622.586155519,"data":"    [GPU 0]  40.0% (4274/10686 tiles)\n"}
+,{"stream_name":"stdout","time":628.005076736,"data":"    [GPU 1]  60.0% (6411/10685 tiles)\n"}
+,{"stream_name":"stdout","time":638.334552213,"data":"    [GPU 0]  60.0% (6411/10686 tiles)\n"}
+,{"stream_name":"stdout","time":653.831232577,"data":"    [GPU 0]  80.0% (8548/10686 tiles)\n"}
+,{"stream_name":"stdout","time":655.153437592,"data":"    [GPU 1]  80.0% (8548/10685 tiles)\n"}
+,{"stream_name":"stdout","time":670.091258473,"data":"    [GPU 0] 100.0% (10685/10686 tiles)\n"}
+,{"stream_name":"stdout","time":670.094693687,"data":"    [GPU 0] 100.0% (10686/10686 tiles)\n"}
+,{"stream_name":"stdout","time":678.597578354,"data":"    [GPU 1] 100.0% (10685/10685 tiles)\n"}
+,{"stream_name":"stdout","time":678.612311677,"data":"    Pruned tiles: 20080/195000 (10.30%)\n"}
+,{"stream_name":"stdout","time":710.5622711,"data":"    [GPU 1]  20.0% (2008/10040 tiles)\n"}
+,{"stream_name":"stdout","time":718.124964988,"data":"    [GPU 0]  20.0% (2008/10040 tiles)\n"}
+,{"stream_name":"stdout","time":749.239823641,"data":"    [GPU 1]  40.0% (4016/10040 tiles)\n"}
+,{"stream_name":"stdout","time":756.093549799,"data":"    [GPU 0]  40.0% (4016/10040 tiles)\n"}
+,{"stream_name":"stdout","time":786.981445017,"data":"    [GPU 1]  60.0% (6024/10040 tiles)\n"}
+,{"stream_name":"stdout","time":790.483727082,"data":"    [GPU 0]  60.0% (6024/10040 tiles)\n"}
+,{"stream_name":"stdout","time":823.999181368,"data":"    [GPU 0]  80.0% (8032/10040 tiles)\n"}
+,{"stream_name":"stdout","time":826.729820115,"data":"    [GPU 1]  80.0% (8032/10040 tiles)\n"}
+,{"stream_name":"stdout","time":860.383815444,"data":"    [GPU 0] 100.0% (10040/10040 tiles)\n"}
+,{"stream_name":"stdout","time":864.170389732,"data":"    [GPU 1] 100.0% (10040/10040 tiles)\n"}
+,{"stream_name":"stdout","time":864.190020658,"data":"  NGC GPU pair counts (with JK) done in 310.4s\n"}
+,{"stream_name":"stdout","time":864.660741522,"data":"\n"}
+,{"stream_name":"stdout","time":864.660780779,"data":"[SGC 0.6\u003cz\u003c0.8] N_data=237939, N_rand=1786301, JK=8\n"}
+,{"stream_name":"stdout","time":865.569645563,"data":"    Pruned tiles: 2305/16653 (13.84%)\n"}
+,{"stream_name":"stdout","time":866.206235756,"data":"    [GPU 1]  20.0% (230/1152 tiles)\n"}
+,{"stream_name":"stdout","time":866.355058428,"data":"    [GPU 0]  19.9% (230/1153 tiles)\n"}
+,{"stream_name":"stdout","time":866.986882464,"data":"    [GPU 1]  39.9% (460/1152 tiles)\n"}
+,{"stream_name":"stdout","time":867.335727409,"data":"    [GPU 0]  39.9% (460/1153 tiles)\n"}
+,{"stream_name":"stdout","time":867.708147448,"data":"    [GPU 1]  59.9% (690/1152 tiles)\n"}
+,{"stream_name":"stdout","time":868.206055599,"data":"    [GPU 0]  59.8% (690/1153 tiles)\n"}
+,{"stream_name":"stdout","time":868.355935816,"data":"    [GPU 1]  79.9% (920/1152 tiles)\n"}
+,{"stream_name":"stdout","time":868.984691185,"data":"    [GPU 0]  79.8% (920/1153 tiles)\n"}
+,{"stream_name":"stdout","time":869.743815427,"data":"    [GPU 1]  99.8% (1150/1152 tiles)\n"}
+,{"stream_name":"stdout","time":869.74593154,"data":"    [GPU 1] 100.0% (1152/1152 tiles)\n"}
+,{"stream_name":"stdout","time":869.754463554,"data":"    [GPU 0]  99.7% (1150/1153 tiles)\n"}
+,{"stream_name":"stdout","time":869.764776112,"data":"    [GPU 0] 100.0% (1153/1153 tiles)\n"}
+,{"stream_name":"stdout","time":869.770058792,"data":"    Pruned tiles: 13574/97188 (13.97%)\n"}
+,{"stream_name":"stdout","time":879.352115831,"data":"    [GPU 1]  20.0% (1357/6787 tiles)\n"}
+,{"stream_name":"stdout","time":879.903313275,"data":"    [GPU 0]  20.0% (1357/6787 tiles)\n"}
+,{"stream_name":"stdout","time":889.383415815,"data":"    [GPU 1]  40.0% (2714/6787 tiles)\n"}
+,{"stream_name":"stdout","time":893.857796724,"data":"    [GPU 0]  40.0% (2714/6787 tiles)\n"}
+,{"stream_name":"stdout","time":898.465902812,"data":"    [GPU 1]  60.0% (4071/6787 tiles)\n"}
+,{"stream_name":"stdout","time":904.427367859,"data":"    [GPU 0]  60.0% (4071/6787 tiles)\n"}
+,{"stream_name":"stdout","time":907.6161922,"data":"    [GPU 1]  80.0% (5428/6787 tiles)\n"}
+,{"stream_name":"stdout","time":915.527720838,"data":"    [GPU 0]  80.0% (5428/6787 tiles)\n"}
+,{"stream_name":"stdout","time":925.118006394,"data":"    [GPU 1] 100.0% (6785/6787 tiles)\n"}
+,{"stream_name":"stdout","time":925.119609045,"data":"    [GPU 1] 100.0% (6787/6787 tiles)\n"}
+,{"stream_name":"stdout","time":926.423847984,"data":"    [GPU 0] 100.0% (6785/6787 tiles)\n"}
+,{"stream_name":"stdout","time":926.441846121,"data":"    [GPU 0] 100.0% (6787/6787 tiles)\n"}
+,{"stream_name":"stdout","time":926.452327999,"data":"    Pruned tiles: 19229/142845 (13.46%)\n"}
+,{"stream_name":"stdout","time":963.925937324,"data":"    [GPU 0]  20.0% (1923/9615 tiles)\n"}
+,{"stream_name":"stdout","time":965.13749684,"data":"    [GPU 1]  20.0% (1922/9614 tiles)\n"}
+,{"stream_name":"stdout","time":1004.258890514,"data":"    [GPU 1]  40.0% (3844/9614 tiles)\n"}
+,{"stream_name":"stdout","time":1004.286737949,"data":"    [GPU 0]  40.0% (3846/9615 tiles)\n"}
+,{"stream_name":"stdout","time":1039.416464016,"data":"    [GPU 1]  60.0% (5766/9614 tiles)\n"}
+,{"stream_name":"stdout","time":1043.897726403,"data":"    [GPU 0]  60.0% (5769/9615 tiles)\n"}
+,{"stream_name":"stdout","time":1075.23217476,"data":"    [GPU 1]  80.0% (7688/9614 tiles)\n"}
+,{"stream_name":"stdout","time":1082.491191522,"data":"    [GPU 0]  80.0% (7692/9615 tiles)\n"}
+,{"stream_name":"stdout","time":1113.616541502,"data":"    [GPU 1] 100.0% (9610/9614 tiles)\n"}
+,{"stream_name":"stdout","time":1113.649675368,"data":"    [GPU 1] 100.0% (9614/9614 tiles)\n"}
+,{"stream_name":"stdout","time":1118.478724419,"data":"    [GPU 0] 100.0% (9615/9615 tiles)\n"}
+,{"stream_name":"stdout","time":1118.480110747,"data":"  SGC GPU pair counts (with JK) done in 252.9s\n"}
+,{"stream_name":"stdout","time":1118.508274526,"data":"\n"}
+,{"stream_name":"stdout","time":1118.50830623,"data":"================ ROBUSTNESS CHECK: 0.6 \u003c= z \u003c= 0.8 (z_eff=0.7063) ================\n"}
+,{"stream_name":"stdout","time":1118.508310783,"data":"  Models: Vacuum-P=(3.3257 deg, 0.04984) | Planck-LCDM=(3.2357 deg, 0.04959)\n"}
+,{"stream_name":"stdout","time":1118.526098428,"data":"  [NGC only]  theta_BAO = 3.4810 +/- 0.0848 deg, dz_BAO = 0.05347 +/- 0.00232 (amp=0.00229)\n"}
+,{"stream_name":"stdout","time":1118.547793143,"data":"  [SGC only]  theta_BAO = 3.1426 +/- 0.0792 deg, dz_BAO = 0.05857 +/- 0.00264 (amp=0.00768)\n"}
+,{"stream_name":"stdout","time":1119.013794068,"data":"  [COMBINED]  theta_BAO = 3.4143 +/- 0.1921 (JK, N=24) [diag: 0.0719] deg\n"}
+,{"stream_name":"stdout","time":1119.013849547,"data":"              dz_BAO    = 0.05452 +/- 0.00284 (JK, N=24) [diag: 0.00204]\n"}
+,{"stream_name":"stdout","time":1119.013873799,"data":"  Real JK pull vs Vacuum-P:    d_theta = +0.46 sigma, d_dz = +1.65 sigma\n"}
+,{"stream_name":"stdout","time":1119.013879684,"data":"  Real JK pull vs Planck-LCDM: d_theta = +0.93 sigma, d_dz = +1.74 sigma\n"}
+,{"stream_name":"stdout","time":1119.015066358,"data":"  Saved /kaggle/working/desi_dr1_lrg_2m_jk_0.6_0.8.npz\n"}
+,{"stream_name":"stderr","time":1127.536117626,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1127.536163383,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1128.034845257,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1128.034872591,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1129.126491617,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1130.701810019,"data":"[NbConvertApp] Writing 423100 bytes to __results__.html\n"}
+]

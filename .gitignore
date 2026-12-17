@@ -10,8 +10,13 @@ data/
 *.npy
 *.npz
 
-# Results & outputs
-results/
+# Results & outputs (keep large FITS & intermediate failed/FP16 runs ignored)
+results/kaggle_dr1/desi_dr1_data/
+results/kaggle_dr1_v3/
+results/kaggle_dr1_v4/
+results/xi_2d_z_0.40_0.60.npz
+!results/kaggle_dr1/*.npz
+!results/kaggle_dr1_v5/*.npz
 
 # Python
 __pycache__/
