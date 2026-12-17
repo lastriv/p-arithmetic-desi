@@ -1,0 +1,6 @@
+numpy
+scipy
+astropy
+treecorr
+matplotlib
+pandas

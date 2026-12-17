@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Data & large catalogs
+data/
+*.fits
+*.fits.gz
+*.hdf5
+*.h5
+*.npy
+*.npz
+
+# Results & outputs
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/

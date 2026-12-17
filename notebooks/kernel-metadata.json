@@ -1,0 +1,15 @@
+{
+  "id": "eliriki/desi-dr1-2d-bao-p-arithmetic",
+  "title": "DESI DR1 2D BAO P-Arithmetic",
+  "code_file": "kaggle_desi_dr1_2d_bao.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
